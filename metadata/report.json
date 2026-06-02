@@ -1,5 +1,4 @@
 {
-  "schema_version": "0.1.0",
   "report_id": "2025-064a",
   "repo_name": "verasight-report-2025-064a",
   "title": "AI Adoption Survey June 2025",
@@ -17,7 +16,5 @@
   "question_count": 11,
   "modules": [
     "AI Adoption Survey June 2025"
-  ],
-  "publication_status": "ready_for_draft",
-  "reuse_status": "reference_only_pending_verasight_license_decision"
+  ]
 }
