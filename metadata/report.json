@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "report_id": "2025-064a",
+  "repo_name": "verasight-report-2025-064a",
+  "title": "AI Adoption Survey June 2025",
+  "wave_id": "2025-064a",
+  "source_report_url": "https://reports.verasight.io/reports/ai-adoption-survey-june-2025",
+  "data_library_url": "https://data.verasight.io/",
+  "field_dates": {
+    "start": "2025-06-19",
+    "end": "2025-06-24"
+  },
+  "population": "US adults age 18+",
+  "mode": "online panel (Verasight Community)",
+  "sponsor": "Verasight",
+  "aapor_transparency": true,
+  "question_count": 11,
+  "modules": [
+    "AI Adoption Survey June 2025"
+  ],
+  "publication_status": "ready_for_draft",
+  "reuse_status": "reference_only_pending_verasight_license_decision"
+}

@@ -1,0 +1,77 @@
+question_id,option_id,option_label,is_missing
+2025-064a_q29,1,Yes,false
+2025-064a_q29,2,No,false
+2025-064a_q3,1,Very optimistic,false
+2025-064a_q3,2,Somewhat optimistic,false
+2025-064a_q3,3,Neutral,false
+2025-064a_q3,4,Somewhat pessimistic,false
+2025-064a_q3,5,Very pessimistic,false
+2025-064a_q3,6,Not sure,false
+2025-064a_q32,1,High school or equivalent,false
+2025-064a_q32,2,Community college or two-year degree,false
+2025-064a_q32,3,Bachelor degree,false
+2025-064a_q32,4,Masters or advanced degree,false
+2025-064a_q32,5,Trade school,false
+2025-064a_q33,1,"To help write essays, reports, or papers",false
+2025-064a_q33,2,To answer test questions,false
+2025-064a_q33,3,To generate ideas or brainstorm,false
+2025-064a_q33,4,To summarize or explain readings or lectures,false
+2025-064a_q33,5,To solve math or science problems,false
+2025-064a_q33,6,To study or prepare for exams,false
+2025-064a_q33,7,To improve grammar or writing style,false
+2025-064a_q33,8,Other (please specify):,false
+2025-064a_q33,9,I haven’t used AI tools for school,false
+2025-064a_q34,1,"",false
+2025-064a_q34,3,"",false
+2025-064a_q34,5,"",false
+2025-064a_q34,10,"",false
+2025-064a_q34,12,"",false
+2025-064a_q34,15,"",false
+2025-064a_q34,20,"",false
+2025-064a_q34,25,"",false
+2025-064a_q34,30,"",false
+2025-064a_q34,40,"",false
+2025-064a_q34,43,"",false
+2025-064a_q34,50,"",false
+2025-064a_q34,60,"",false
+2025-064a_q34,65,"",false
+2025-064a_q34,75,"",false
+2025-064a_q34,80,"",false
+2025-064a_q35,1,Fully approved – AI tools are encouraged and integrated into coursework or assignments.,false
+2025-064a_q35,2,"Partially approved – AI tools are allowed in specific contexts or subjects, with clear guidelines.",false
+2025-064a_q35,3,Conditionally approved – AI tools may be used with explicit teacher approval or under supervision.,false
+2025-064a_q35,4,Not approved – Use of AI tools is generally prohibited or discouraged in academic work.,false
+2025-064a_q35,5,Unsure – I don’t know what the school’s policy is regarding AI tools.,false
+2025-064a_q36,1,Very often – I regularly use AI tools in ways I know are not allowed.,false
+2025-064a_q36,2,Often – I sometimes rely on AI tools despite knowing it goes against the rules.,false
+2025-064a_q36,3,"Occasionally – I’ve done this a few times, but not regularly.",false
+2025-064a_q36,4,"Rarely – I have done it once or twice, but not recently.",false
+2025-064a_q36,5,Never – I always follow the rules about AI usage.,false
+2025-064a_q36,6,Never – I do not use AI for school work,false
+2025-064a_q37,0,"",false
+2025-064a_q37,10,"",false
+2025-064a_q37,20,"",false
+2025-064a_q37,25,"",false
+2025-064a_q37,30,"",false
+2025-064a_q37,40,"",false
+2025-064a_q37,50,"",false
+2025-064a_q37,56,"",false
+2025-064a_q37,60,"",false
+2025-064a_q37,65,"",false
+2025-064a_q37,70,"",false
+2025-064a_q37,75,"",false
+2025-064a_q37,80,"",false
+2025-064a_q37,85,"",false
+2025-064a_q37,90,"",false
+2025-064a_q37,96,"",false
+2025-064a_q37,98,"",false
+2025-064a_q37,99,"",false
+2025-064a_q37,100,"",false
+2025-064a_q38,1,Yes,false
+2025-064a_q38,2,No,false
+2025-064a_q4,1,Yes,false
+2025-064a_q4,2,No,false
+2025-064a_q8,1,Easier,false
+2025-064a_q8,2,Harder,false
+2025-064a_q8,3,About the same,false
+2025-064a_q8,4,Not sure,false
