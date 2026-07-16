@@ -1,6 +1,6 @@
 # Questionnaire
 
-Source report: <https://reports.verasight.io/reports/ai-adoption-survey-june-2025>
+Source report: <https://github.com/Verasight/verasight-report-2025-064a>
 
 ## 2025-064a_q29
 
@@ -9,6 +9,8 @@ Do you feel pressure to use AI to keep up with others in your field?
 ## 2025-064a_q3
 
 Looking ahead, how do you feel about the growing role of AI in society?
+
+Filter: nan
 
 ## 2025-064a_q32
 
@@ -21,6 +23,8 @@ How are you using AI, if at all, for your school work?
 ## 2025-064a_q34
 
 What percentage of your work do you think you use AI tools for?
+
+Filter: If How are you using AI, if at all, for your school work? Select all that apply. I haven’t used AI tools for school Is Not Selected
 
 ## 2025-064a_q35
 
@@ -46,3 +50,4 @@ Have you used artificial intelligence (AI) tools in your work or personal life a
 
 Overall, has AI made your daily life easier, harder, or about the same?
 
+Filter: nan
